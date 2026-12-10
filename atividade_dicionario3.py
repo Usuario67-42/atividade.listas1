@@ -1,3 +1,4 @@
+#Questao 3
 pessoas = {}
 
 while True:
